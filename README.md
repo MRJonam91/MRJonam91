@@ -100,7 +100,7 @@ Voluntary support / Sostegno facoltativo: [GitHub Sponsors](https://github.com/s
 <!-- github-data:start -->
 ## GitHub in numeri / GitHub at a glance
 
-**87 repository pubbliche** · **172 stelle** · **12 follower**
+**87 repository pubbliche** · **173 stelle** · **12 follower**
 
 Stelle ricevute da tutte le repository pubbliche personali, inclusi fork e archivi. / Stars received across all personal public repositories, including forks and archived repositories.
 
