@@ -110,12 +110,12 @@ Ultimi push; escluse repository archiviate, fork e questa pagina. / Latest pushe
 
 | Repository | Descrizione / Description | Stelle / Stars |
 |---|---|---:|
+| [superenalotto](https://github.com/MRJonam91/superenalotto) | Analisi e consultazione delle estrazioni SuperEnalotto. | 2 |
 | [all-social-media-algorithms-explained](https://github.com/MRJonam91/all-social-media-algorithms-explained) | Bilingual, source-backed guides to ranking and discovery on 16 social platforms, with 18 installable skills. | 1 |
 | [FlowForgeAI](https://github.com/MRJonam91/FlowForgeAI) | Local ComfyUI Studio for image and video workflows. Inspect the queue, track runs and export the exact graph and generation parameters. | 2 |
 | [sotto-l-albero](https://github.com/MRJonam91/sotto-l-albero) | Secret Santa per gruppi privati con desideri, lettere e minigiochi. Private gift exchanges with wishlists, mini-games and group challenges. | 2 |
 | [freelance-project-checks](https://github.com/MRJonam91/freelance-project-checks) | Free local agent skill for freelance revision costs. Python CLI, transparent assumptions, IT/EN docs. | 2 |
 | [codex-social-channel-skills](https://github.com/MRJonam91/codex-social-channel-skills) | Skill Codex per Instagram, LinkedIn, YouTube, TikTok, X, Threads e Reddit, con flussi di misurazione. | 2 |
-| [codex-social-playbooks](https://github.com/MRJonam91/codex-social-playbooks) | Skill Codex in italiano per strategia social, validazione e lancio di progetti e community. | 2 |
 
 [Tutte le repository pubbliche / All public repositories](https://github.com/MRJonam91?tab=repositories)
 
