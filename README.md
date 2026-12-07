@@ -100,7 +100,7 @@ Voluntary support / Sostegno facoltativo: [GitHub Sponsors](https://github.com/s
 <!-- github-data:start -->
 ## GitHub in numeri / GitHub at a glance
 
-**87 repository pubbliche** · **173 stelle** · **12 follower**
+**87 repository pubbliche** · **175 stelle** · **12 follower**
 
 Stelle ricevute da tutte le repository pubbliche personali, inclusi fork e archivi. / Stars received across all personal public repositories, including forks and archived repositories.
 
@@ -110,12 +110,12 @@ Ultimi push; escluse repository archiviate, fork e questa pagina. / Latest pushe
 
 | Repository | Descrizione / Description | Stelle / Stars |
 |---|---|---:|
+| [disney-lorcana-companion](https://github.com/MRJonam91/disney-lorcana-companion) | ✨ The Ultimate Disney Lorcana TCG Companion &amp; Guide: Standalone Interactive Web Guides, Complete 14-Set History, Card Rarities, Tournament Meta Analytics &amp; Tabletop Tools (IT, EN, FR, DE, ES) | 2 |
 | [superenalotto](https://github.com/MRJonam91/superenalotto) | Analisi e consultazione delle estrazioni SuperEnalotto. | 2 |
 | [all-social-media-algorithms-explained](https://github.com/MRJonam91/all-social-media-algorithms-explained) | Bilingual, source-backed guides to ranking and discovery on 16 social platforms, with 18 installable skills. | 1 |
 | [FlowForgeAI](https://github.com/MRJonam91/FlowForgeAI) | Local ComfyUI Studio for image and video workflows. Inspect the queue, track runs and export the exact graph and generation parameters. | 2 |
 | [sotto-l-albero](https://github.com/MRJonam91/sotto-l-albero) | Secret Santa per gruppi privati con desideri, lettere e minigiochi. Private gift exchanges with wishlists, mini-games and group challenges. | 2 |
 | [freelance-project-checks](https://github.com/MRJonam91/freelance-project-checks) | Free local agent skill for freelance revision costs. Python CLI, transparent assumptions, IT/EN docs. | 2 |
-| [codex-social-channel-skills](https://github.com/MRJonam91/codex-social-channel-skills) | Skill Codex per Instagram, LinkedIn, YouTube, TikTok, X, Threads e Reddit, con flussi di misurazione. | 2 |
 
 [Tutte le repository pubbliche / All public repositories](https://github.com/MRJonam91?tab=repositories)
 
